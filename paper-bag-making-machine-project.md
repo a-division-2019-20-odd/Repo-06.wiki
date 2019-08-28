@@ -11,3 +11,12 @@ the machine has two modes of operation
 
 2.semi automatic
 
+# technical specifications of paper bag machine
+| production capacity | 70 to 150 bags per minute |
+|----------------------|--------------------------|
+ | required paper | single side poly coated |
+|paper thickness |using 50 to 150 GSM paper|
+|bag size|widht 12 to 42 cm;lenght 18 to 65 cm;side/bottom gusset 4 to 16 cm|
+|electrical supply|three phases/single phase|
+|power consumption|3.5 kw|
+|machine dimension|2700*1400*1900 mm (LWH)| 
