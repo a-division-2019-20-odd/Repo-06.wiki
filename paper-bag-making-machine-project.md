@@ -23,4 +23,6 @@ the machine has two modes of operation
 |automation control|by PLC|
 |number of sensor|two|
 
+## auto sensor
 
+The machines operation is monitored by an automatic sensor control system.The sensors continuously monitor the production process and stops the machine if the paper cup is not released,if wallpaper not represent,if bottom paper is not present or if the finished paper bag are not removed beyond a specific count.This system helps in reducing the wastage and bag rejection.In the event of any malfunction during the production process,the machine will be automatically swicthed off.This system ensures the longevity of the machine components. 
