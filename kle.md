@@ -1,6 +1,5 @@
 # Kletech friends
 ## division A 
-### Girls
 |roll number|name|    
 |-----------|-----|
 |121|sheetala|
