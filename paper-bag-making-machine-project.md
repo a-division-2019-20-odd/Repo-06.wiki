@@ -20,3 +20,7 @@ the machine has two modes of operation
 |electrical supply|three phases/single phase|
 |power consumption|3.5 kw|
 |machine dimension|2700*1400*1900 mm (LWH)| 
+|automation control|by PLC|
+|number of sensor|two|
+
+
