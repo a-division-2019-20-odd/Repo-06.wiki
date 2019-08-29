@@ -8,8 +8,13 @@ In 1852,_Francis wolle_, a school teacher invented the machine to mass produce p
 the machine has two modes of operation 
 
 1.automatic
+![](https://www.saintytec.com/wp-content/uploads/2019/02/Figure-2-Fully-automatic-paper-bag-making-machine.jpg)
+fig.01
 
 2.semi automatic
+
+![](https://tse3.mm.bing.net/th?id=OIP.gIfZViUYFTd4Tuc58-dbVAAAAA&pid=Api&P=0&w=300&h=300)
+fig.02
 
 # technical specifications of paper bag machine
 | production capacity | 70 to 150 bags per minute |
