@@ -19,6 +19,9 @@ paper comes from trees-lots and lots of tress. the logging industry,influenced b
 ### what is paper bag made of?
 in most of cases paper grocery bags are made from recycled paper, which is gathered and processed in a recycling paper mill. in rare cases, the paper is created from fresh paper pulp which is essentially thin shavings of wood from trees.
 
+### various sizes of paper bags are available
+![](http://www.purplepalette.in/images/services/paper-bag/8.jpg)
+
 ###  why did plastic bags replace paper bags?
 plastic bags were invented as an alternative to paper grocery bags in the late 1970's to protect trees and prevent clear-cutting of our forests. plastic bags are a by-product of natural gas extraction and provide an environmental solution to the burn off of this gas during the refining process.
 
@@ -46,6 +49,12 @@ fig.02
 |automation control|by PLC|
 |number of sensor|two|
 
-## auto sensor
+## automatic paper bag making machine
+Automatic paper bag making machine works with the help of auto sensor.
+
+ ### auto sensor
 
 The machines operation is monitored by an automatic sensor control system.The sensors continuously monitor the production process and stops the machine if the paper cup is not released,if wallpaper not represent,if bottom paper is not present or if the finished paper bag are not removed beyond a specific count.This system helps in reducing the wastage and bag rejection.In the event of any malfunction during the production process,the machine will be automatically swicthed off.This system ensures the longevity of the machine components. 
+
+![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg)
+
