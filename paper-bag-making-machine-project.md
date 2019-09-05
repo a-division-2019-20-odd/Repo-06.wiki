@@ -149,7 +149,7 @@ which sterilizes bacteria and is water repellent which helps in wet packaging. T
 ### 5) Bakery Bags
 Bakery bags are crafted specifically to protect your food products. With glassine and wax paper linings, these bags preserve the taste and freshness of perishable items, making them perfect for bread, cookies, and even coffee.
 
-
+![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy3ZNx8x2k34sBW9NBgUZwcEdPIvnmk5sYUoCiZI76SSYPJf2CTA)
 
 [INFORMATION ON DIFFERENT TYPES OF PAPER BAGS](https://blog.papermart.com/small-business/9-types-of-paper-bags/)
  
