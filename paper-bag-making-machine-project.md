@@ -33,6 +33,19 @@ the machine has two modes of operation
 fig.01
 [automatic paper bag making machine](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj9ituA8rjkAhWPf30KHRXrBMYQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.saintytec.com%2Fpaper-bag-making-machine%2F&psig=AOvVaw3aW9go-H8Q5ZG44whdBcXd&ust=1567745690398952)
 
+COMPONENTS IN AUTOMATIC PAPER BAG MAKING MACHINE:
+|MECHANICAL|electrical|
+|-----------|----------|
+|lead screw motor|arduino board|
+|frame|L293D motor driver|
+|belt|
+|gear motor|
+|stud|
+|conveyor|
+|roller|
+|sheet metal|
+|motors nos-3|
+
 2.semi automatic
 
 ![](https://tse3.mm.bing.net/th?id=OIP.gIfZViUYFTd4Tuc58-dbVAAAAA&pid=Api&P=0&w=300&h=300)
