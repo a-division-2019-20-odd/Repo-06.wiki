@@ -47,6 +47,18 @@ COMPONENTS IN AUTOMATIC PAPER BAG MAKING MACHINE:
 |sheet metal     |
 |motors nos-3    |
 
+ ### ARDUINO BOARD:
+ Arduino is a single-board microcontroller meant to make the application more accessible which are interactive objects and its surroundings. The hardware features with an open-source hardware board designed around an 8-bit Atmel AVR microcontroller or a 32-bit Atmel ARM. Current models consists a USB interface, 6 analog input pins and 14 digital I/O pins that allows the user to attach various extension boards.
+
+[INFO ON ARDUINO BOARD](https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/)
+
+### L293D MOTOR DRIVER:
+It works on the concept of H-bridge. H-bridge is a circuit which allows the voltage to be flown in either direction. As you know voltage need to change its direction for being able to rotate the motor in clockwise or anticlockwise direction, Hence H-bridge IC are ideal for driving a DC motor.
+
+In a single L293D chip there are two h-Bridge circuit inside the IC which can rotate two dc motor independently. Due its size it is very much used in robotic application for controlling DC motors. Given below is the pin diagram of a L293D motor controller.
+
+[L293D motor driver](https://www.rakeshmondal.info/L293D-Motor-Driver)
+
 2.semi automatic
 
 ![](https://tse3.mm.bing.net/th?id=OIP.gIfZViUYFTd4Tuc58-dbVAAAAA&pid=Api&P=0&w=300&h=300)
