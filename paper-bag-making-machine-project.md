@@ -1,4 +1,9 @@
-# Invention of paper bag making machine
+### PROBLEM STATEMENT:
+A bag manufacturing company has received requirement from the malls to design and manufacture various kinds of paper bags.it is now looking for a machine which can manufacture paper bags.
+
+
+
+## Invention of paper bag making machine
 Patent model for paper bag making machine was applied by _margaret knight_ (1836-1914) and _lydia deubener_ using this model to demonstrate their machine that folded and pasted flat-bottomed paper bags.
 margaret was granted patent for this invention in 1879.
 
@@ -116,3 +121,35 @@ The machines operation is monitored by an automatic sensor control system.The se
 ![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg) fig 3
 image citation
 [automatic paper bag machine](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ffully-automatic-paper-bag-making-machine-13195265448.html&psig=AOvVaw2Ddsr6mUvv5rIXfUim_1Hg&ust=1567745162242359)
+
+
+## TYPES PF PAPER BAGS:
+### 1) S.O.S. Bags
+The S.O.S. bag is the preferred lunch carrier of children and office workers the world over. Recognizable by its iconic brown color, the S.O.S bag stands on its own so that you can fill it with food, drinks, and treats easily. Perfect for toting small items, S.O.S. bags come in a variety of colors for a touch of modern flair.
+
+ ![.](http://packagingsuppliesuk.co.uk/wp-content/uploads/2019/02/Brown-6.jpg)
+
+### 2) Pinch-Bottom Bags
+The wide-top construction of the pinch bottom bag allows it to remain open while being loaded. With a tapered end, envelope-like seal, and grease-resistant glassine lining, it makes for an ideal packaging solution for baked goods.
+
+![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwI1UQmKpKnCZQ5aIaez6sHzuxA1QdA6EKBG4NXKKS18ooA3ic)
+ 
+
+### 3) Merchandise Bags
+Merchandise bags offer a dependable, stylish way for customers to bring home their in-store purchases. With some customization, you can add a branded touch — whether you’re a small business owner or an event planner looking for an eye-catching container for your party favors.
+
+ ![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC6zSgzAznWS3faAVPq6LEwhNKZL6_ATZkjqSlENsBTlsx-qSmGA)
+
+### 4) Medicinal Use bags
+which sterilizes bacteria and is water repellent which helps in wet packaging. These paper bags are the ideal and appropriate alternative. They are made of 100% medical grade paper, which is porous to sterilant. Further, the moisture absorbent paper helps to dissipate condensate - helping to fight wet pack
+
+![.](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk6YIdqEYfEZtahQh08ajiBHhhel9JWeWOjstIhtRptcn4PmYs)
+ 
+
+### 5) Bakery Bags
+Bakery bags are crafted specifically to protect your food products. With glassine and wax paper linings, these bags preserve the taste and freshness of perishable items, making them perfect for bread, cookies, and even coffee.
+
+
+
+[INFORMATION ON DIFFERENT TYPES OF PAPER BAGS](https://blog.papermart.com/small-business/9-types-of-paper-bags/)
+ 
