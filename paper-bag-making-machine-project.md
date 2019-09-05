@@ -50,14 +50,42 @@ COMPONENTS IN AUTOMATIC PAPER BAG MAKING MACHINE:
  ### ARDUINO BOARD:
  Arduino is a single-board microcontroller meant to make the application more accessible which are interactive objects and its surroundings. The hardware features with an open-source hardware board designed around an 8-bit Atmel AVR microcontroller or a 32-bit Atmel ARM. Current models consists a USB interface, 6 analog input pins and 14 digital I/O pins that allows the user to attach various extension boards.
 
+![.](https://www.proto-pic.co.uk/user/products/large/ArduinoUno_R3_Front_450px__56471__20476.jpg)
 [INFO ON ARDUINO BOARD](https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/)
 
 ### L293D MOTOR DRIVER:
 It works on the concept of H-bridge. H-bridge is a circuit which allows the voltage to be flown in either direction. As you know voltage need to change its direction for being able to rotate the motor in clockwise or anticlockwise direction, Hence H-bridge IC are ideal for driving a DC motor.
 
 In a single L293D chip there are two h-Bridge circuit inside the IC which can rotate two dc motor independently. Due its size it is very much used in robotic application for controlling DC motors. Given below is the pin diagram of a L293D motor controller.
-
+![.](https://potentiallabs.com/cart/image/cache/catalog/L293D_1-800x800.jpg)
 [L293D motor driver](https://www.rakeshmondal.info/L293D-Motor-Driver)
+
+### JOHNSON GEAR MOTOR:
+It is a simple DC motor featuring metal gearbox for driving the shaft of the motor, so it is a mechanically commutated electric motor which is powered from DC supply
+
+[JOHNSON GEAR MOTOR](https://robu.in/product/johnson-motor-made-india-500-rpm/)
+![.](https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L._SX425_.jpg)
+
+### LEAD SCREW MOTOR:
+ a screw used as a linkage in a machine, to translate turning motion into linear motion. Because of the large area of sliding contact between their male and female members, screw threads have larger frictional energy losses compared to other linkages. They are not typically used to carry high power, but more for intermittent use in low power actuator and positioner mechanisms. Common applications are linear actuators, machine slides (such as in machine tools), vises, presses, and jacks.
+[LEAD SCREW MOTOR](https://en.wikipedia.org/wiki/Leadscrew)
+
+![.](https://pbclinear.com//PbcLinear/media/Products/Lead%20Screw/LeadScrew_Group_Nema17RCF.jpg?ext=.jpg)
+
+### COST ANALYSIS OF AN AUTOMATIC PAPER BAG MAKING MACHINE
+|COMPONENTS|COST IN Rs|
+|----------|----------|
+|arduino board|600|
+|L293D motor  |300|
+|motors (3)   |2300|
+|sheet metal  |200|
+|conveyor     |1000|
+|roller       |400|
+|stud         |150|
+|frame        |900|
+|fabrications |3000|
+|assembly     |3000|
+|total        |13650|
 
 2.semi automatic
 
