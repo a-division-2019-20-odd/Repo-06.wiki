@@ -1,6 +1,14 @@
 ### PROBLEM STATEMENT:
 A bag manufacturing company has received requirement from the malls to design and manufacture various kinds of paper bags.it is now looking for a machine which can manufacture paper bags.
 
+## INTRODUCTION;
+Before paper bags, plastic bags were used on a large scale harming the environment.Not only the terrestrial life but also the aquatic life.it was the main reason for global warming and was the main reason in raising the atmospheric temperature of the earth.plastic bags takes forever to decompose and makes the soil barren.Paper bags are the perfect replacement for plastic bags.they are not only natural but also decompoe quickly underground.they are basically produced from wood
+
+
+Standard brown paper bags are made from kraft paper. Tote-style paper bags, such as those often used by department stores or as gift bags, can be made from any kind of paper, and come in any color. Paper bags can be made from recycled paper, with some local laws requiring bags to have a minimum percentage of post-consumer recycled content.
+
+ the recyclable factor of paper bags make them more eco friendly.
+ We hereby present you the different kinds of machines to produce paper bags and the approx cost of it and also some types of paper bags.
 
 
 ## Invention of paper bag making machine
