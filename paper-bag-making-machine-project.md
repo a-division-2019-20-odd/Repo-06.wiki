@@ -31,12 +31,13 @@ the machine has two modes of operation
 1.automatic
 ![](https://www.saintytec.com/wp-content/uploads/2019/02/Figure-2-Fully-automatic-paper-bag-making-machine.jpg)
 fig.01
+[automatic paper bag making machine](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj9ituA8rjkAhWPf30KHRXrBMYQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.saintytec.com%2Fpaper-bag-making-machine%2F&psig=AOvVaw3aW9go-H8Q5ZG44whdBcXd&ust=1567745690398952)
 
 2.semi automatic
 
 ![](https://tse3.mm.bing.net/th?id=OIP.gIfZViUYFTd4Tuc58-dbVAAAAA&pid=Api&P=0&w=300&h=300)
 fig.02
-
+ [semi automatic paper bag making machine](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwid4qTG8rjkAhXEfn0KHTReCUMQjRx6BAgBEAQ&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.indiamart.com%252Fproddetail%252Fsemi-automatic-paper-bag-making-machine-11839200533.html%26psig%3DAOvVaw3wqkkj6ZW-T1N-Jscx4puF%26ust%3D1567745814134462&psig=AOvVaw3wqkkj6ZW-T1N-Jscx4puF&ust=1567745814134462)
 # technical specifications of paper bag machine
 | production capacity | 70 to 150 bags per minute |
 |----------------------|--------------------------|
@@ -54,7 +55,10 @@ Automatic paper bag making machine works with the help of auto sensor.
 
  ### auto sensor
 
-The machines operation is monitored by an automatic sensor control system.The sensors continuously monitor the production process and stops the machine if the paper cup is not released,if wallpaper not represent,if bottom paper is not present or if the finished paper bag are not removed beyond a specific count.This system helps in reducing the wastage and bag rejection.In the event of any malfunction during the production process,the machine will be automatically swicthed off.This system ensures the longevity of the machine components. 
+The machines operation is monitored by an automatic sensor control system.The sensors continuously monitor the production process and stops the machine if the paper cup is not released,if wallpaper not represent,if bottom paper is not present or if the finished paper bag are not removed beyond a specific count.This system helps in reducing the wastage and bag rejection.In the event of any malfunction during the production process,the machine will be automatically swicthed off.This system ensures the longevity of the machine components.
 
-![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg)
+ 
 
+![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg) fig 3
+image citation
+[automatic paper bag machine](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ffully-automatic-paper-bag-making-machine-13195265448.html&psig=AOvVaw2Ddsr6mUvv5rIXfUim_1Hg&ust=1567745162242359)
