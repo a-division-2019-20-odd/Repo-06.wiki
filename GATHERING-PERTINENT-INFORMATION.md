@@ -7,46 +7,48 @@ Before paper bags, plastic bags were used on a large scale harming the environme
 
 Standard brown paper bags are made from kraft paper. Tote-style paper bags, such as those often used by department stores or as gift bags, can be made from any kind of paper, and come in any color. Paper bags can be made from recycled paper, with some local laws requiring bags to have a minimum percentage of post-consumer recycled content.
 
- the recyclable factor of paper bags make them more eco friendly.
+ The recyclable factor of paper bags make them more eco friendly.
  We hereby present you the different kinds of machines to produce paper bags and the approx cost of it and also some types of paper bags.
 
 
 ## Invention of paper bag making machine
-Patent model for paper bag making machine was applied by _margaret knight_ (1836-1914) and _lydia deubener_ using this model to demonstrate their machine that folded and pasted flat-bottomed paper bags.
-margaret was granted patent for this invention in 1879.
+Patent model for paper bag making machine was applied by _Margaret knight_ (1836-1914) and _Lydia Deubener_ using this model to demonstrate their machine that folded and pasted flat-bottomed paper bags.
+Margaret was granted patent for this invention in 1879.
 
-In 1852,_Francis wolle_, a school teacher invented the machine to mass produce paper bags. In 1883 _charles stilwell_ patented a machine that made square-bottomed paper bags with pleated sides,making them easier to fold and store. This style of bag came to be known as the S.O.S or self opening sack.
+In 1852,_Francis Wolle_, a school teacher invented the machine to mass produce paper bags. In 1883 _Charles Stilwell_ patented a machine that made square-bottomed paper bags with pleated sides,making them easier to fold and store. This style of bag came to be known as the S.O.S or self opening sack.
 
-### where do paper bags come from?
-paper comes from trees-lots and lots of tress. the logging industry,influenced by companies like weyerhaeuser and kimberly-clark,is huge and the process to get that paper bag to the grocery store is long,sordid and exacts a heavy toll on the planet.
+### Where do paper bags come from?
+paper comes from trees-lots and lots of tress. the logging industry,influenced by companies like Weyerhaeuser and Kimberly-Clark,is huge and the process to get that paper bag to the grocery store is long,sordid and exacts a heavy toll on the planet.
 
-### what can i do with the paper bag?
-1.ripen fruit faster
-2.store homemade popcorn
-3.clean windows
-4.serve snacks
-5.collect compost
-6.wrap a gift
-7.filter material
+### What can i do with the paper bag?
+1.Ripen fruit faster
+2.Store homemade popcorn
+3.Clean windows
+4.Serve snacks
+5.Collect compost
+6.Wrap a gift
+7.Filter material
 
-### what is paper bag made of?
-in most of cases paper grocery bags are made from recycled paper, which is gathered and processed in a recycling paper mill. in rare cases, the paper is created from fresh paper pulp which is essentially thin shavings of wood from trees.
+### What is paper bag made of?
+In most of cases paper grocery bags are made from recycled paper, which is gathered and processed in a recycling paper mill. in rare cases, the paper is created from fresh paper pulp which is essentially thin shavings of wood from trees.
 
-### various sizes of paper bags are available
+### Various sizes of paper bags are available
 ![](http://www.purplepalette.in/images/services/paper-bag/8.jpg)
 
-###  why did plastic bags replace paper bags?
-plastic bags were invented as an alternative to paper grocery bags in the late 1970's to protect trees and prevent clear-cutting of our forests. plastic bags are a by-product of natural gas extraction and provide an environmental solution to the burn off of this gas during the refining process.
+###  Why did plastic bags replace paper bags?
+Plastic bags were invented as an alternative to paper grocery bags in the late 1970's to protect trees and prevent clear-cutting of our forests. plastic bags are a by-product of natural gas extraction and provide an environmental solution to the burn off of this gas during the refining process.
 
-## mode of operations of machine:
-the machine has two modes of operation 
+## Mode of operations of machine:
+The machine has two modes of operation 
 
-1.automatic
+1.Automatic
 ![](https://www.saintytec.com/wp-content/uploads/2019/02/Figure-2-Fully-automatic-paper-bag-making-machine.jpg)
 fig.01
 [automatic paper bag making machine](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj9ituA8rjkAhWPf30KHRXrBMYQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.saintytec.com%2Fpaper-bag-making-machine%2F&psig=AOvVaw3aW9go-H8Q5ZG44whdBcXd&ust=1567745690398952)
 
 COMPONENTS IN AUTOMATIC PAPER BAG MAKING MACHINE:
+     
+      Table No.01 : components in automatic paper bag making machine
 
 |MECHANICAL|ELECTRICAL|
 |----------|----------|
@@ -74,7 +76,7 @@ In a single L293D chip there are two h-Bridge circuit inside the IC which can ro
 [L293D motor driver](https://www.rakeshmondal.info/L293D-Motor-Driver)
 
 ### JOHNSON GEAR MOTOR:
-It is a simple DC motor featuring metal gearbox for driving the shaft of the motor, so it is a mechanically commutated electric motor which is powered from DC supply
+It is a simple DC motor featuring metal gearbox for driving the shaft of the motor, so it is a mechanically commutated electric motor which is powered from DC supply.
 
 [JOHNSON GEAR MOTOR](https://robu.in/product/johnson-motor-made-india-500-rpm/)
 ![.](https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L._SX425_.jpg)
@@ -86,6 +88,9 @@ It is a simple DC motor featuring metal gearbox for driving the shaft of the mot
 ![.](https://pbclinear.com//PbcLinear/media/Products/Lead%20Screw/LeadScrew_Group_Nema17RCF.jpg?ext=.jpg)
 
 ### COST ANALYSIS OF AN AUTOMATIC PAPER BAG MAKING MACHINE
+
+       Table No.02 : cost analysis 
+
 |COMPONENTS|COST IN Rs|
 |----------|----------|
 |arduino board|600|
@@ -100,13 +105,17 @@ It is a simple DC motor featuring metal gearbox for driving the shaft of the mot
 |assembly     |3000|
 |total        |13650|
 
-2.semi automatic
+2.Semi automatic
 
  ![](https://tse3.mm.bing.net/th?id=OIP.gIfZViUYFTd4Tuc58-dbVAAAAA&pid=Api&P=0&w=300&h=300)
                
  fig.02
  [semi automatic paper bag making machine](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwid4qTG8rjkAhXEfn0KHTReCUMQjRx6BAgBEAQ&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.indiamart.com%252Fproddetail%252Fsemi-automatic-paper-bag-making-machine-11839200533.html%26psig%3DAOvVaw3wqkkj6ZW-T1N-Jscx4puF%26ust%3D1567745814134462&psig=AOvVaw3wqkkj6ZW-T1N-Jscx4puF&ust=1567745814134462)
-# technical specifications of paper bag machine
+
+# Technical specifications of paper bag machine
+
+       Table No.03 : technical specifications
+
 | production capacity | 70 to 150 bags per minute |
 |----------------------|--------------------------|
  | required paper | single side poly coated |
@@ -118,10 +127,10 @@ It is a simple DC motor featuring metal gearbox for driving the shaft of the mot
 |automation control|by PLC|
 |number of sensor|two|
 
-## automatic paper bag making machine
+## Automatic paper bag making machine
 Automatic paper bag making machine works with the help of auto sensor.
 
- ### auto sensor
+ ### Auto sensor
 
 The machines operation is monitored by an automatic sensor control system.The sensors continuously monitor the production process and stops the machine if the paper cup is not released,if wallpaper not represent,if bottom paper is not present or if the finished paper bag are not removed beyond a specific count.This system helps in reducing the wastage and bag rejection.In the event of any malfunction during the production process,the machine will be automatically swicthed off.This system ensures the longevity of the machine components.
 
