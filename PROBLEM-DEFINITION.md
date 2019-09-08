@@ -37,7 +37,7 @@
 
 1)Size of the machine should be 2x2 ft.
 
-2)Machine should be manufactured under the budget of 3000Rs.
+2)Machine should be manufactured under the budget of Rs3000/-.
 
 3)Producuction of bags which can hold a empty water bottle of half litre.
 
@@ -45,3 +45,5 @@
 
 ## PROBLEM DEFINITION VERSION 1.2 : 
 
+ Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce 
+ the paper bags of any colours. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft size. Machine should produce the paper bags which can hold a half litre empty bottle and the capacity of the machine should be 3 hours. 
