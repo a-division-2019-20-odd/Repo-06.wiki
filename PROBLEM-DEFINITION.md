@@ -1,4 +1,4 @@
- |         QUESTIONS SUCH AS               |  ANSWER   | OBJECTIVES | FUNCTIONS | CONSTRAINTS |
+ |     QUESTIONS SUCH AS(designer)      | ANSWER(clients) | OBJECTIVES | FUNCTIONS | CONSTRAINTS |
  |-----------------------------------------|-----------|------------|-----------|-------------|
  |1) What should be the size of paper bag making machine?|2x2 feet|    -    |     -    |     #    |
  |2) At what cost the machine should be manufactured?| Rs3000/-|    -    |    -     |     #     |
