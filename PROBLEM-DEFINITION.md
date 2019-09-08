@@ -1,6 +1,19 @@
+ |         QUESTIONS SUCH AS               |  ANSWER   | OBJECTIVES | FUNCTIONS | CONSTRAINTS |
+ |-----------------------------------------|-----------|------------|-----------|-------------|
+ |What should be the size of paper bag making machine?|2x2 feet|    -    |     -    |     *    |
+ |At what cost the machine should be manufactured?| Rs3000/-|    -    |    -     |     *     |
+ |Should the be automatic/semiautomatic? | Automatic |   *   |    -    |    -    |
+ |What colours of paper bags should the machine manufacture| Any colour |    *    |    -   |   -   |
+ |What should be the capacity of paper bags?| Bag should hold a half litre empty water bottle|   -    |   -   |    *    |
+ |What should be the capacity of the machine?|Machine should work 3 hours per day|        |          |     *     |
+ |Should the machine be portable/non-portable?|Portable |    *     |    -     |     -      |
+ |How should machine indicate the process of completion?|notifying to mobile|    -    |    *     |     -     |
+ |Should the machine be user-friendly or not?|user-friendly|    *     |     -     |     -     |
+ |Should the machine be light-weight or heavy?|light-weight|     *     |          |           |
+ |How should machine indicate the shortage of materials?|By alarm|     -     |     *      |     -    |
 ## The objectives:
 1)Automatic
-
+  
 2)Colour of bags
 
 3)Portable
@@ -9,7 +22,7 @@
 
 5)Light weight
 
-## PAIR-WISE COMPARISON CHART(PCC)
+## PAIR-WISE COMPARISON CHART (PCC)
 
   |Objectives    |Automatic|Portable|User-friendly|Light-weight|colour of bags | Total|
   | ------------ |---------|--------|-------------|------------|---------------|----- |
@@ -27,6 +40,8 @@
 3)Portable
 
 4)light-weight
+
+5)colour of bags
 
 ## PROBLEM DEFINITION VERSION 1.1 :
 
@@ -51,7 +66,7 @@
 
 ## The functions :
 
-1)Inication of process completion by sending notification to mobile phone.
+1)Indication of process completion by sending notification to mobile phone.
 
 2)Indication of shortage of materials in the machine by alarm.
 
