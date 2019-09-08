@@ -26,7 +26,7 @@
 
 3)Portable
 
-2)light-weight
+4)light-weight
 
 ## PROBLEM DEFINITION VERSION 1.1 :
 
