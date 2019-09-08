@@ -3,7 +3,7 @@
  |1) What should be the size of paper bag making machine?|2x2 feet|   -    |    -    |    #    |
  |2) At what cost the machine should be manufactured?| Rs3000/-|   -    |    -    |    #     |
  |3) Should the be automatic/semiautomatic? | Automatic |   #   |   -    |    -    |
- |4) What colours of paper bags should the machine manufacture| Any colour |    #    |    -   |   -   |
+ |4) What colours of paper bags should the machine manufacture?| Any colour |    #    |    -   |   -   |
  |5) What should be the capacity of paper bags?|Bag should hold half litre empty water bottle|   -    |   -   |    #    |
  |6) What should be the capacity of the machine?|Machine should work 3 hours per day|   -    |     -    |    #     |
  |7) Should the machine be portable/non-portable?|Portable |    #     |    -     |     -      |
