@@ -102,8 +102,9 @@ It is a simple DC motor featuring metal gearbox for driving the shaft of the mot
 
 2.semi automatic
 
-    ![](https://tse3.mm.bing.net/th?id=OIP.gIfZViUYFTd4Tuc58-dbVAAAAA&pid=Api&P=0&w=300&h=300)
-                fig.02
+ ![](https://tse3.mm.bing.net/th?id=OIP.gIfZViUYFTd4Tuc58-dbVAAAAA&pid=Api&P=0&w=300&h=300)
+               
+ fig.02
  [semi automatic paper bag making machine](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwid4qTG8rjkAhXEfn0KHTReCUMQjRx6BAgBEAQ&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.indiamart.com%252Fproddetail%252Fsemi-automatic-paper-bag-making-machine-11839200533.html%26psig%3DAOvVaw3wqkkj6ZW-T1N-Jscx4puF%26ust%3D1567745814134462&psig=AOvVaw3wqkkj6ZW-T1N-Jscx4puF&ust=1567745814134462)
 # technical specifications of paper bag machine
 | production capacity | 70 to 150 bags per minute |
