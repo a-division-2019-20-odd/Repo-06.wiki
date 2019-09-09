@@ -73,11 +73,11 @@
 
 2)Indication of shortage of materials in the machine by alarm.
 
-3)cutting.
+3)cutting size-wise.
 
 4)pressing.
 
-5)printing.
+5)printing designs on paper bags.
 
 6)punching.
 
