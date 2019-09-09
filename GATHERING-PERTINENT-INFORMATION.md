@@ -136,9 +136,7 @@ Automatic paper bag making machine works with the help of auto sensor.
 The machines operation is monitored by an automatic sensor control system.The sensors continuously monitor the production process and stops the machine if the paper cup is not released,if wallpaper not represent,if bottom paper is not present or if the finished paper bag are not removed beyond a specific count.This system helps in reducing the wastage and bag rejection.In the event of any malfunction during the production process,the machine will be automatically swicthed off.This system ensures the longevity of the machine components.
 
  
-
-![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg)                     f 
-
+![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg)                      
 fig.03 [automatic paper bag machine](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ffully-automatic-paper-bag-making-machine-13195265448.html&psig=AOvVaw2Ddsr6mUvv5rIXfUim_1Hg&ust=1567745162242359)
 
 
