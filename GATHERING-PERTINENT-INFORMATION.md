@@ -136,7 +136,23 @@ It is a simple DC motor featuring metal gearbox for driving the shaft of the mot
 |number of sensor|two|
 
 ## Automatic paper bag making machine
-Automatic paper bag making machine works with the help of auto sensor.
+ 
+ ### Manufacturing Process of Paper Bag.
+
+Step 1: cutting. Initially, cutting of paper roll according to the size of the paper bag that wants to be manufactured using the automatic paper bag machine.
+
+Step 2: Pressing.
+
+Step 3: Printing.
+
+Step 4: Punching. 
+
+Step 5: Handle attach.
+
+Step 6: Packaging.
+
+
+_Automatic paper bag making machine works with the help of auto sensor._
 
  ### Auto sensor
 
