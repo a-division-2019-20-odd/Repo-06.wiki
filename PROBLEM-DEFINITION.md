@@ -86,8 +86,10 @@
 ## PROBLEM DEFINITION VERSION 1.3 :
  
  Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce 
- the paper bags of any colours. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine 
+ the paper bags of any colors. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine 
  should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine 
  should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day.
  Machine should indicate the process of completion by sending the notification to mobile phone and shortage or materials 
- by alarm.   
+ by alarm. Machine should cut the papers according to the size of bag to be manufactured and it should press the papers 
+ for proper foldings. Machine should print the designs on the paper. At last the machine should attach the handles to 
+ paper bags.    
