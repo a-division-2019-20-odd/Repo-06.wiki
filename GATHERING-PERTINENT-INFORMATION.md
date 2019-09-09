@@ -19,7 +19,7 @@ Margaret was granted patent for this invention in 1879.
 In 1852,_Francis Wolle_, a school teacher invented the machine to mass produce paper bags. In 1883 _Charles Stilwell_ patented a machine that made square-bottomed paper bags with pleated sides,making them easier to fold and store. This style of bag came to be known as the S.O.S or self opening sack.
 
 ### Where do paper bags come from?
-paper comes from trees-lots and lots of tress. the logging industry,influenced by companies like Weyerhaeuser and Kimberly-Clark,is huge and the process to get that paper bag to the grocery store is long,sordid and exacts a heavy toll on the planet.
+Paper comes from trees-lots and lots of tress. the logging industry,influenced by companies like Weyerhaeuser and Kimberly-Clark,is huge and the process to get that paper bag to the grocery store is long,sordid and exacts a heavy toll on the planet.
 
 ### What can i do with the paper bag?
 1.Ripen fruit faster
