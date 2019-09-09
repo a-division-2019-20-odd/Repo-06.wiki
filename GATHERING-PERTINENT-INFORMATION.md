@@ -2,7 +2,7 @@
 ### PROBLEM STATEMENT:
 A bag manufacturing company has received requirement from the malls to design and manufacture various kinds of paper bags.it is now looking for a machine which can manufacture paper bags.
 
-## INTRODUCTION;
+## INTRODUCTION:
 Before paper bags, plastic bags were used on a large scale harming the environment.Not only the terrestrial life but also the aquatic life.it was the main reason for global warming and was the main reason in raising the atmospheric temperature of the earth.plastic bags takes forever to decompose and makes the soil barren.Paper bags are the perfect replacement for plastic bags.they are not only natural but also decompoe quickly underground.they are basically produced from wood
 
 
