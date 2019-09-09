@@ -22,12 +22,19 @@ In 1852,_Francis Wolle_, a school teacher invented the machine to mass produce p
 Paper comes from trees-lots and lots of tress. the logging industry,influenced by companies like Weyerhaeuser and Kimberly-Clark,is huge and the process to get that paper bag to the grocery store is long,sordid and exacts a heavy toll on the planet.
 
 ### What can i do with the paper bag?
+
 1.Ripen fruit faster
+
 2.Store homemade popcorn
+
 3.Clean windows
+
 4.Serve snacks
+
 5.Collect compost
+
 6.Wrap a gift
+
 7.Filter material
 
 ### What is paper bag made of?
