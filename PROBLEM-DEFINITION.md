@@ -73,6 +73,16 @@
 
 2)Indication of shortage of materials in the machine by alarm.
 
+3)cutting.
+
+4)pressing.
+
+5)printing.
+
+6)punching.
+
+7)handle attaching.
+
 ## PROBLEM DEFINITION VERSION 1.3 :
  
  Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce 
