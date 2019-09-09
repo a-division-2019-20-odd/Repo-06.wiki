@@ -142,6 +142,13 @@ image citation
 [automatic paper bag machine](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ffully-automatic-paper-bag-making-machine-13195265448.html&psig=AOvVaw2Ddsr6mUvv5rIXfUim_1Hg&ust=1567745162242359)
 
 
+## Top 5 Environmental Benefits of Using Printed Paper Bags
+ 1) Paper bags are recyclable. The eco friendly bags are mostly made materials that are easy to get decomposed by the bacteria and other microorganisms.
+2) They help in cutting down toxic waste. 
+3) Paper bags are reusable. 
+4) They are a great energy saver. 
+5) Paper bags help to conserve natural resources
+
 ## TYPES PF PAPER BAGS:
 ### 1) S.O.S. Bags
 The S.O.S. bag is the preferred lunch carrier of children and office workers the world over. Recognizable by its iconic brown color, the S.O.S bag stands on its own so that you can fill it with food, drinks, and treats easily. Perfect for toting small items, S.O.S. bags come in a variety of colors for a touch of modern flair.
