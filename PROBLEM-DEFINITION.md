@@ -3,24 +3,25 @@
  |1) What should be the size of paper bag making machine?|2x2 feet|   -    |    -    |    #    |
  |2) At what cost the machine should be manufactured?| Rs3000/-|   -    |    -    |    #     |
  |3) Should the be automatic/semiautomatic? | Automatic |   #   |   -    |    -    |
- |4) What colours of paper bags should the machine manufacture?| Any colour |    #    |    -   |   -   |
+ |4) What colours of paper bags should the machine manufacture?| Any colour |    -    |    -   |   -   |
  |5) What should be the capacity of paper bags?|Bag should hold half litre empty water bottle|   -    |   -   |    #    |
  |6) What should be the capacity of the machine?|Machine should work 3 hours per day|   -    |     -    |    #     |
  |7) Should the machine be portable/non-portable?|Portable |    #     |    -     |     -      |
- |8) How should machine indicate the process of completion?|notifying to mobile|    -    |    #     |     -    |
+ |8) How should machine indicate the process of completion?|sending message to mobile|    -    |    #     |     -    |
  |9) Should the machine be user-friendly or not?|user-friendly|    #     |     -    |    -     |
  |10) Should the machine be light-weight or heavy?|light-weight|    #     |     -     |     -     |
  |11) How should machine indicate the shortage of materials?|By alarm|    -     |     #      |     -    |
-## The objectives:
+ |12) how many paper bags should be manufactured per minute?|one per min|    -      |      -    |     #      |
+
+## The objectives in order of decreasing value of importance and the list is:
+
 1)Automatic
-  
-2)Colour of bags
 
-3)Portable
+2)Portable
 
-4)User friendly
+3)User friendly
 
-5)Light weight
+4)Light weight
 
 ## PAIR-WISE COMPARISON CHART (PCC)
 
@@ -30,7 +31,7 @@
   |Portable      |    0    |   -    |      0      |     1      |      1        |   2  |
   |User-friendly |    0    |   1    |      -      |     1      |      1        |   3  |
   |Light-weight  |    0    |   0    |      0      |     -      |      1        |   1  |  
-  |colour of bags|    0    |   0    |      0      |     0      |      -        |   0  |
+  
 
 ## The objectives in order of decreasing value of importance and the list is:
 1)Automatic
@@ -41,7 +42,6 @@
 
 4)light-weight
 
-5)colour of bags
 
 ## PROBLEM DEFINITION VERSION 1.1 :
 
@@ -54,15 +54,18 @@
 
 2)Machine should be manufactured under the budget of Rs3000/-.
 
-3)Producuction of bags which can hold a empty water bottle of half litre.
+3)Producuction of bags which can hold a empty water bottle of half litre with a dimension of 8x4 inches .
 
-4)Capacity of the machine should be 3 hours.
+4)The machine should work 3 hours per day continuously.
+
+5)One bag should be manufactured per minute.
 
 ## PROBLEM DEFINITION VERSION 1.2 : 
 
  Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce 
  the paper bags of any colours. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine 
- should produce the paper bags which can hold a half litre empty bottle and the capacity of the machine should be 3 hours. 
+ should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine 
+ should work 3 hours per day continuously. One bag should be manufactured per minute and total of 180 bags per day.
 
 ## The functions :
 
@@ -74,6 +77,7 @@
  
  Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce 
  the paper bags of any colours. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine 
- should produce the paper bags which can hold a half litre empty bottle and the capacity of the machine should be 3 hours. 
+ should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine 
+ should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day.
  Machine should indicate the process of completion by sending the notification to mobile phone and shortage or materials 
  by alarm.   
