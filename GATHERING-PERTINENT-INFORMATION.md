@@ -137,9 +137,9 @@ The machines operation is monitored by an automatic sensor control system.The se
 
  
 
-![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg) fig 3
-image citation
-[automatic paper bag machine](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ffully-automatic-paper-bag-making-machine-13195265448.html&psig=AOvVaw2Ddsr6mUvv5rIXfUim_1Hg&ust=1567745162242359)
+![](https://4.imimg.com/data4/PV/LF/MY-32395248/full-automatic-paper-bag-making-machine-500x500.jpg)                     f 
+
+fig.03 [automatic paper bag machine](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ffully-automatic-paper-bag-making-machine-13195265448.html&psig=AOvVaw2Ddsr6mUvv5rIXfUim_1Hg&ust=1567745162242359)
 
 
 ## Top 5 Environmental Benefits of Using Printed Paper Bags
