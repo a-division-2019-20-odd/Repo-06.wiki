@@ -149,6 +149,11 @@ image citation
 4) They are a great energy saver. 
 5) Paper bags help to conserve natural resources
 
+## Disadvantages of paper bags over plastic bags
+
+Consider that both materials have drawbacks for the environment. Before you brown bag it, consider these environmental disadvantages of paper: Causes pollution: Paper production emits air pollution, specifically 70 percent more pollution than the production of plastic bags 
+
+
 ## TYPES PF PAPER BAGS:
 ### 1) S.O.S. Bags
 The S.O.S. bag is the preferred lunch carrier of children and office workers the world over. Recognizable by its iconic brown color, the S.O.S bag stands on its own so that you can fill it with food, drinks, and treats easily. Perfect for toting small items, S.O.S. bags come in a variety of colors for a touch of modern flair.
