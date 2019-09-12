@@ -81,7 +81,6 @@
 
 6)punching.
 
-7)handle attaching.
 
 ## PROBLEM DEFINITION VERSION 1.3 :
  
@@ -91,5 +90,4 @@
  should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day.
  Machine should indicate the process of completion by sending the notification to mobile phone and shortage or materials 
  by alarm. Machine should cut the papers according to the size of bag to be manufactured and it should press the papers 
- for proper foldings. Machine should print the designs on the paper. At last the machine should attach the handles to 
- paper bags.    
+ for proper foldings. Machine should print the designs on the paper. 
