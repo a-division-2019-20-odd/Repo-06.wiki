@@ -10,7 +10,7 @@
  |8) How should machine indicate the process of completion?|sending message to mobile|    -    |    #     |     -    |
  |9) Should the machine be user-friendly or not?|user-friendly|    #     |     -    |    -     |
  |10) Should the machine be light-weight or heavy?|light-weight|    #     |     -     |     -     |
- |11) How should machine indicate the shortage of materials?|By alarm|    -     |     #      |     -    |
+ |11) How should machine indicate the shortage of materials?|By buzzer|    -     |     #      |     -    |
  |12) how many paper bags should be manufactured per minute?|one per min|    -      |      -    |     #      |
 
 ## The objectives in order of decreasing value of importance and the list is:
@@ -34,6 +34,7 @@
   
 
 ## The objectives in order of decreasing value of importance and the list is:
+
 1)Automatic
 
 2)User-friendly
@@ -87,5 +88,5 @@
  should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine 
  should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day.
  Machine should indicate the process of completion by sending the notification to mobile phone and shortage of materials 
- like paper,glue or thread by alarm. Machine should cut the papers according to the size of bag to be manufactured and it 
+ like paper,glue or thread by buzzer. Machine should cut the papers according to the size of bag to be manufactured and it 
  should press the papers for proper foldings.
