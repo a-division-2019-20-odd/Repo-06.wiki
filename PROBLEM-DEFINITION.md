@@ -77,9 +77,7 @@
 
 4)pressing.
 
-5)printing designs on paper bags.
-
-6)punching.
+5)punching.
 
 
 ## PROBLEM DEFINITION VERSION 1.3 :
@@ -88,6 +86,6 @@
  the paper bags of any colors. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine 
  should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine 
  should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day.
- Machine should indicate the process of completion by sending the notification to mobile phone and shortage or materials 
- by alarm. Machine should cut the papers according to the size of bag to be manufactured and it should press the papers 
- for proper foldings. Machine should print the designs on the paper. 
+ Machine should indicate the process of completion by sending the notification to mobile phone and shortage of materials 
+ like paper,glue or thread by alarm. Machine should cut the papers according to the size of bag to be manufactured and it 
+ should press the papers for proper foldings.
