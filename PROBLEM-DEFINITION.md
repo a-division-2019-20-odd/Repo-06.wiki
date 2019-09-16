@@ -74,13 +74,13 @@
 
 2)Indication of shortage of materials in the machine by alarm.
 
-3)cutting size-wise.
+3)cutting paper according to the size of bag to be manufactured.
 
-4)pressing.
+4)pressing for proper foldings.
 
 5)handle attaching.
 
-6)punching.
+6)punching for closing.
 
 
 ## PROBLEM DEFINITION VERSION 1.3 :
