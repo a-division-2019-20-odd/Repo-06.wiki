@@ -34,8 +34,6 @@ Design a safe,automatic, paper bag making machine built at a minimal cost of 3,0
 ***
 ### GLASS BOX MODEL
 ***
-
-
 ***
 
 
