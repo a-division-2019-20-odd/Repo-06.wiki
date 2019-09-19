@@ -2,8 +2,8 @@
 ***
 
 > # **PROBLEM DEFINITION VERSION 1.3:** 
-***
-Design a safe,automatic, paper bag making machine built at a minimal cost of 3,000 rupees which is portable and looks formally good, which is user-friendly. The machine is covered completely. The machine is user-friendly in terms of ease of operation by a Human, as the machine is controlled by mobile Alerts. The size of the machine is 2 ft X 2 ft X 2 ft and the paper bags must have a flat base, be glued, hold the weight atleast 100gm of required materials in it. The thickness of the paper is 100 GSM and the rate of production of paper bags is atleast one paper bag per minute. The dimensions of the paper bags are 28cmX12cmX8cm. The machine is controlled wirelessly and there is an Buzzer for the shortage of raw materials (like adhesive,threads) and process completion. The machine accepts the papers of different predefined dimensions one by one. The flat base and sides of the paper bags are formed by folding followed by pressing and punching of handles.
+***Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce the paper bags of any colors. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day. Machine should indicate the process of completion by sending the notification to mobile phone and shortage of materials like paper,glue or thread by buzzer. Machine should cut the papers according to the size of bag to be manufactured and it should press the papers for proper foldings. At last machine should attach the handle to bag
+
 ***    
 
 ***
