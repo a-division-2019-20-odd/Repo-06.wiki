@@ -30,7 +30,7 @@ Design a safe,automatic, paper bag making machine built at a minimal cost of 3,0
 ***
 ### FUNCTION TREE
 ***
-![Function Tree](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Function%20tree.png)
+
 ***
 ### GLASS BOX MODEL
 ***
