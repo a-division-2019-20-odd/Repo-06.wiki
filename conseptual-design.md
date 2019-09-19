@@ -45,7 +45,7 @@
 |---------|------|------|------|------|
 |Inserting Paper|Tray Carrier![tray](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/single_drip_tray_carrier.jpeg)|By Hand![Hand](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images.png)|Conveyer Belt![Convver Belt](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images.jpeg)|Robotic Arms|
 |Folding| Pressing Machine | Cylinders |  Hydrolaulics | By Hand![Hand](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images.png) |
-|Interlocking| Pressing | Thread![Thread](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(5).jpeg) | Adhesives  | -------| 
+|Interlocking| Pressing | Thread![Thread](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(5).jpeg) | Adhesives![Adhesive](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(4).jpeg)  | -------| 
 |Indication Of Process Of Completion| Alarm![Alarm](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(6).jpeg) | Buzzer![Buzzer](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(9).jpeg) | LED Lights![Led Lights](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(8).jpeg) | Siren | 
 |Dispensing The Paper Bag| Tray Carrier![Tray Carrier](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/single_drip_tray_carrier.jpeg) | Conveyer Belt![Conveyer Belt](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images.jpeg) | Robotic Arm | By Hand![Hand](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images.png) |
 
