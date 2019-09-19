@@ -34,8 +34,7 @@
 ***
 ### GLASS BOX MODEL
 ***
-
-
+![Glass Box](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/glass%20box.jpg)
 ***
 
 
