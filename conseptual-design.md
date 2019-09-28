@@ -2,15 +2,21 @@
 ***
 
 > # **PROBLEM DEFINITION VERSION 1.3:** 
-***Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce the paper bags of any colors. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day. Machine should indicate the process of completion by sending the notification to mobile phone and shortage of materials like paper,glue or thread by buzzer. Machine should cut the papers according to the size of bag to be manufactured and it should press the papers for proper foldings. At last machine should attach the handle to bag
+Design an automatic paper bag making machine, which is user-friendly and portable, which is light-weight and can produce the paper bags of any colors. Cost of the machine should not exceed Rs3000/- and it should be of 2x2 ft in size. Machine should produce the paper bags which can hold a half litre empty bottle with the dimension of 8x4 inches and the machine should work 3 hours per day continuously.One bag should be manufactured per minute and total of 180 bags per day. Machine should indicate the process of completion by sending the notification to mobile phone and shortage of materials like paper,glue or thread by buzzer. Machine should cut the papers according to the size of bag to be manufactured and it should press the papers for proper foldings. At last machine should attach the handle to bag
 
 ***    
 
 ***
 
 ### BLACK BOX MODEL
+   | INPUTS | OUTPUTS |
+   |--------|---------|
+   | Electricity | Heat and sound |
+   | Paper and adhesive | paper bag |
+   | User input |     |
+
 ***
-![Black Box](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Black%20box.png)
+
 
 
 ***
