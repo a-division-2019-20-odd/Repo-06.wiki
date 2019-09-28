@@ -8,7 +8,6 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 
 ***
 
-### BLACK BOX MODEL
    | INPUTS | OUTPUTS |
    |--------|---------|
    | Electricity | Heat and sound |
@@ -17,7 +16,12 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 
 ***
 
+  ### BLACK BOX
+   
 
+***
+### List of functions 
+  
 
 ***
 |S.No|    User Interaction     |     System Behaviour     |
