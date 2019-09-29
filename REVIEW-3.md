@@ -25,3 +25,7 @@
 | portable   |   |   |    |    |
 |User friendly|    |    |    |    |
 |Light weight |    |    |    |    |
+|cost  |   |   |  |   |
+|+ score |  |  |  |  |
+|- score |  |  |  |  |
+| Total  |  |  |  |  |
