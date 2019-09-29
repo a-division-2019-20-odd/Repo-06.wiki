@@ -16,3 +16,12 @@
    | Portable  |    |
    |User friendly|   |
    |Light weight |   | 
+
+## PUGH CHART
+
+| OBJECTIVES |DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
+|------------|-------------|-------------|-------------|-------------|
+| automatic  |    |    |    |    |
+| portable   |   |   |    |    |
+|User friendly|    |    |    |    |
+|Light weight |    |    |    |    |
