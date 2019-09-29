@@ -21,14 +21,14 @@
 
 | OBJECTIVES |DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |------------|-------------|-------------|-------------|-------------|
-| automatic  |    |    |    |    |
-| portable   |   |   |    |    |
-|User friendly|    |    |    |    |
-|Light weight |    |    |    |    |
-|cost  |   |   |  |   |
-|+ score |  |  |  |  |
-|- score |  |  |  |  |
-| Total  |  |  |  |  |
+| automatic  |    |Datum  |    |    |
+| portable   |   |Datum   |    |    |
+|User friendly|    |Datum   |    |    |
+|Light weight |    |Datum  |    |    |
+|cost  |   | Datum  |  |   |
+|+ score |  | 0 |  |  |
+|- score |  | 0  |  |  |
+| Total  |  | 0 |  |  |
 
 The best concept selected is ___________________ .
 
