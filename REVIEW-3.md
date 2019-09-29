@@ -12,10 +12,10 @@
  
    | OBJECTIVES | WEIGHTAGE |
    |------------|-----------|
-   | Automatic  |     |
-   | Portable  |    |
-   |User friendly|   |
-   |Light weight |   | 
+   | Automatic  |  08   |
+   | Portable  |  04  |
+   |User friendly| 07  |
+   |Light weight | 03  | 
 
 ## PUGH CHART
 
