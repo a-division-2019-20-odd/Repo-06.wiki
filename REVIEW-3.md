@@ -7,3 +7,12 @@
 3)User friendly
 
 4)Light weight
+
+## ASSIGN WEIGHTAGE FOR THE STATED OBJECTIVES : 
+ 
+   | OBJECTIVES | WEIGHTAGE |
+   |------------|-----------|
+   | Automatic  |     |
+   | Portable  |    |
+   |User friendly|   |
+   |Light weight |   | 
