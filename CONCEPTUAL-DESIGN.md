@@ -35,7 +35,7 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 | 07 | |Joining of Handles by Punching & Pressing|
 | 08 ||Indication of Process Completion| 
 | 09 |     | Stores the Paper Bag |
-| 10 |Paper Bag is ready|
+| 10 |  |
 
 ***
 ### FUNCTION TREE
