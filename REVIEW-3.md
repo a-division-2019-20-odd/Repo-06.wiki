@@ -49,4 +49,6 @@ The best concept selected is ___________________ .
 |         |  User friendly |     |   |
 |         |  Light weight |     |    |
 |    04.  |  Automatic |     |      |
-|         |  Portable   |    |     |     
+|         |  Portable   |    |     | 
+|         |  User friendly |      |      |
+|         |  Light weight |      |        |    
