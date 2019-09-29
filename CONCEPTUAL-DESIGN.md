@@ -48,6 +48,9 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 
 ***
 ### FUNCTION TREE
+    
+    ![](https://github.com/a-division-2019-20-odd/Repo-06/commit/f0dfaf15909d4d191a7bc60a3dc7dc7defa0ba5c)
+
 ***
 
 ***
