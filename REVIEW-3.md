@@ -31,3 +31,22 @@
 | Total  |  |  |  |  |
 
 The best concept selected is ___________________ .
+
+## Justification :
+
+| Design Idea No. | Objective | Score given |               Justification                |
+|-----------------|-----------|-------------|--------------------------------------------|
+|      01.        | Automatic |  |    |
+|                 | Portable  |   |    |
+|        |    User friendly  |   |   |
+|        | Light weight |   |     |
+|    02.  | Automatic |    |     |
+|         | Portable |    |     |
+|          | User friendly |    |    |
+|          |  Light weight  |    |    |
+|   03.    | Automatic |     |     |
+|          | Portable |     |      |
+|         |  User friendly |     |   |
+|         |  Light weight |     |    |
+|    04.  |  Automatic |     |      |
+|         |  Portable   |    |     |     
