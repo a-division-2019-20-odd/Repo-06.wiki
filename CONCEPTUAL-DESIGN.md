@@ -49,7 +49,7 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 ***
 ### FUNCTION TREE
 ***
-![Function Tree](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/fgfhj.png)
+
 ***
 ### GLASS BOX MODEL
 ***
