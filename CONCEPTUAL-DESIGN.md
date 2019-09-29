@@ -23,9 +23,13 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 ### List of functions 
  
   1)switching on the machine.
+  
   2)inserting the paper roll.
+  
   3)base and side formation.
+  
   4)handle attaching.
+  
   5)switching off the machine.
 
 ***
