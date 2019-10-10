@@ -77,11 +77,10 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 |Indication Of Process Of Completion| Alarm![Alarm](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(6).jpeg) | Buzzer![Buzzer](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(9).jpeg) | LED Lights![Led Lights](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(8).jpeg) | Siren![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images%20(7).jpeg) | 
 |Dispensing The Paper Bag| Tray Carrier![Tray Carrier](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/single_drip_tray_carrier.jpeg) | Conveyer Belt![Conveyer Belt](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images.jpeg) | Robotic Arm![Robotic arm](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/robotic-arm-with-gripper-diy-kit-all-nuts-bolts-included-servos-original-imaf8xf3p4jsmtms.jpeg) | By Hand![Hand](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/images.png) |
 
-### PAPER BAG MAKING MACHINE DESIGNS
-![Design1](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/20191006_212839.jpeg)
-
-
-
+## PAPER BAG MAKING MACHINE DESIGNS
+### Design 1![Design1](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/20191006_212839.jpeg)
+### Design 2![Design2](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/WhatsApp%20Image%202019-10-10%20at%201.18.51%20PM.jpeg)
+### Design 3
 
 
 
