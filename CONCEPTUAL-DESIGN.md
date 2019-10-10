@@ -80,8 +80,7 @@ Design an automatic paper bag making machine, which is user-friendly and portabl
 ## PAPER BAG MAKING MACHINE DESIGNS
 ### Design 1![Design1](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/20191006_212839.jpeg)
 ### Design 2![Design2](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/WhatsApp%20Image%202019-10-10%20at%201.18.51%20PM.jpeg)
-### Design 3
-
+### Design 3![Design 3](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/WhatsApp%20Image%202019-10-10%20at%201.19.08%20PM.jpeg)
 
 
                       
