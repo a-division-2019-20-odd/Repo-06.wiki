@@ -21,8 +21,8 @@
 
 | OBJECTIVES |DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |------------|-------------|-------------|-------------|-------------|
-| automatic  |    |Datum  |    |    |
-| portable   |   |Datum   |    |    |
+| automatic  | +   |Datum  | +   |  +  |
+| portable   | +  |Datum   | +   | +   |
 |User friendly|    |Datum   |    |    |
 |Light weight |    |Datum  |    |    |
 |cost  |   | Datum  |  |   |
