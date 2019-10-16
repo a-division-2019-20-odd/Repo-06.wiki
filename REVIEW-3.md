@@ -21,14 +21,13 @@
 
 | OBJECTIVES |DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |------------|-------------|-------------|-------------|-------------|
-| automatic  | +   |Datum  | +   |  +  |
+| automatic  | ++   |Datum  | ++   |  ++  |
 | portable   | +  |Datum   | +   | +   |
-|User friendly|    |Datum   |    |    |
-|Light weight |    |Datum  |    |    |
-|cost  |   | Datum  |  |   |
-|+ score |  | 0 |  |  |
-|- score |  | 0  |  |  |
-| Total  |  | 0 |  |  |
+|User friendly| +   |Datum   | -   | +   |
+|Light weight |-    |Datum  |-    |  +  |
+|+ score | 27 | 0 | 20 | 30 |
+|- score | 3 | 0  | 10 | 0 |
+| Total  |24  | 0 |10  | 30 |
 
 The best concept selected is ___________________ .
 
@@ -36,19 +35,19 @@ The best concept selected is ___________________ .
 
 | Design Idea No. | Objective | Score given |               Justification                |
 |-----------------|-----------|-------------|--------------------------------------------|
-|      01.        | Automatic |  |    |
-|                 | Portable  |   |    |
-|        |    User friendly  |   |   |
-|        | Light weight |   |     |
-|    02.  | Automatic |    |     |
-|         | Portable |    |     |
-|          | User friendly |    |    |
-|          |  Light weight  |    |    |
-|   03.    | Automatic |     |     |
-|          | Portable |     |      |
-|         |  User friendly |     |   |
-|         |  Light weight |     |    |
-|    04.  |  Automatic |     |      |
-|         |  Portable   |    |     | 
-|         |  User friendly |      |      |
-|         |  Light weight |      |        |    
+|      01.        | Automatic |8  |    |
+|                 | Portable  | 4  |    |
+|        |    User friendly  |7   |   |
+|        | Light weight |-3   |     |
+|    02.  | Automatic |  0  | -    |
+|         | Portable |0    |   -  |
+|          | User friendly |0    | -   |
+|          |  Light weight  | 0   | -   |
+|   03.    | Automatic | 7    |     |
+|          | Portable |  4   |      |
+|         |  User friendly | -7    |   |
+|         |  Light weight | -3    |    |
+|    04.  |  Automatic |  8   |      |
+|         |  Portable   |4    |     | 
+|         |  User friendly | 7     |      |
+|         |  Light weight | 3     |        |    
