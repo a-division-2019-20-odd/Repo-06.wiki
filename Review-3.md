@@ -106,39 +106,39 @@ Interaction Details:
  
  *Folding And Applying Glue*
 
-| Interaction |     |   |  |
-|-------------|----------|---------|------------|
-| Energy interaction | Yes | No | No |
-| Data interaction | Yes | No | No |
-| Material interaction | Yes | Yes | No |
-| Spatial interaction | Yes | Yes | No |
+| Interaction |     |  
+|-------------|----------|
+| Energy interaction | Yes | 
+| Data interaction | Yes |
+| Material interaction | Yes |
+| Spatial interaction | Yes |
   
 *Cutting And Punching* 
 
-| Interaction |  |  |  |
-|-------------|--------|---------|------------|
-| Energy interaction | Yes | Yes | No |
-| Data interaction | No | No | No |
-| Material interaction | Yes | Yes | No |
-| Spatial interaction | Yes | No | No | 
+| Interaction |  | 
+|-------------|--------|
+| Energy interaction | Yes |
+| Data interaction | No |
+| Material interaction | Yes |
+| Spatial interaction | Yes |
 
 *Conveyer Belt*
 
-| Interaction |  |  |  |
-|-------------|--------|----------|------------|
-| Energy interaction | Yes | Yes | No |
-| Data interaction | No | No | Yes |
-| Material interaction | Yes | Yes | No |
-| Spatial interaction | Yes | Yes | No |
+| Interaction |  | 
+|-------------|--------|
+| Energy interaction | Yes | 
+| Data interaction | No | 
+| Material interaction | Yes |
+| Spatial interaction | Yes | 
 
 *Storage*
 
-| Interaction |  |  | |
-|-------------|--------|----------|---------|
-| Energy interaction | Yes | Yes | No |
-| Data interaction | Yes | No | No |
-| Material interaction | No | No | Yes |
-| Spatial interaction | No | No | No |
+| Interaction |  | 
+|-------------|--------|
+| Energy interaction | Yes | 
+| Data interaction | Yes | 
+| Material interaction | No |
+| Spatial interaction | No |
 
 
 
