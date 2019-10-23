@@ -106,7 +106,7 @@ Interaction Details:
  
  *Folding And Applying Glue*
 
-| Interaction | Adding   |  Storing | Indication |
+| Interaction |     |   |  |
 |-------------|----------|---------|------------|
 | Energy interaction | Yes | No | No |
 | Data interaction | Yes | No | No |
@@ -115,7 +115,7 @@ Interaction Details:
   
 *Cutting And Punching* 
 
-| Interaction |  Adding| Storing | Indication |
+| Interaction |  |  |  |
 |-------------|--------|---------|------------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | No | No |
@@ -124,7 +124,7 @@ Interaction Details:
 
 *Conveyer Belt*
 
-| Interaction | Adding | Storing | Indication |
+| Interaction |  |  |  |
 |-------------|--------|----------|------------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | No | No | Yes |
@@ -133,7 +133,7 @@ Interaction Details:
 
 *Storage*
 
-| Interaction | Adding | Storing  | Indication|
+| Interaction |  |  | |
 |-------------|--------|----------|---------|
 | Energy interaction | Yes | Yes | No |
 | Data interaction | Yes | No | No |
