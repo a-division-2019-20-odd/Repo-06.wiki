@@ -104,7 +104,7 @@ Interaction Details:
 
 # 8.System Interaction details table(for all the subsystems)
  
- *ADDITION OF Paper Bag*
+ *Folding And Applying Glue*
 
 | Interaction | Adding   |  Storing | Indication |
 |-------------|----------|---------|------------|
@@ -113,7 +113,7 @@ Interaction Details:
 | Material interaction | Yes | Yes | No |
 | Spatial interaction | Yes | Yes | No |
   
-*WRAPPING OF CHOCOLATES* 
+*Cutting And Punching* 
 
 | Interaction |  Adding| Wrapping| Indication |
 |-------------|--------|---------|------------|
@@ -122,7 +122,7 @@ Interaction Details:
 | Material interaction | Yes | Yes | No |
 | Spatial interaction | Yes | Yes | No | 
 
-*STORING OF WRAPPED CHOCOLATE*
+*Conveyer Belt*
 
 | Interaction | Adding | Storing | Indication |
 |-------------|--------|----------|------------|
@@ -131,7 +131,7 @@ Interaction Details:
 | Material interaction | Yes | Yes | No |
 | Spatial interaction | Yes | Yes | No |
 
-*INDICATION OF PROCESS COMPLETION*
+*Storage*
 
 | Interaction | Adding | Storing  | Indication|
 |-------------|--------|----------|---------|
