@@ -98,13 +98,13 @@ Interaction Details:
 
 ## 2.Energy Interaction:Some of energy interactions are acting between one subsystem and the other.( Electrical energy in the one subsystem is converted into mechanical energy where work is being done)
 
-## 3.Data Interactions: Signals used between one subsystem to another will help the packing of chocolate in a systematic way. However the signals of one subsystem are linked with each other.
+## 3.Data Interactions: Signals used between one subsystem to another will help in making of paper bag in a systematic way. However the signals of one subsystem are linked with each other.
 
 ## 4.Special Interactions: These are physical connections Between one subsystem to another that defines the whole Machine.
 
 # 8.System Interaction details table(for all the subsystems)
  
- *ADDITION OF CHOCOLATES*
+ *ADDITION OF Paper Bag*
 
 | Interaction | Adding   |  Storing | Indication |
 |-------------|----------|---------|------------|
