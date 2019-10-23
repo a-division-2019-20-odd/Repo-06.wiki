@@ -44,10 +44,10 @@
 |                 | Portability |           4 |  As the size of machine is not small which makes less portable for the user               |
 |                 | Cost        |            -10| As there is Conveyer Belt  and 3 Dc motors, the cost of production increases  |
 |  *2.*        | Semi-automatic   |      18   |            |          
-|                | Safety |              -16  |            |
-|                | Easy To Use |         6    |            |
-|                | Portability |          -8  |            |
-|                |   Cost      |            10|            |
+|                | Safety |              -16  | compared to design 3 this is not so safe as we have to handle it manually|
+|                | Easy To Use |         6    | this is easy to use as there is no difficult mechanism is introduced|
+|                | Portability |          -8  | this is not portable as it has to be fixed |
+|                |   Cost      |            10| this machine is not expensive compared to design 3|
 |  *3.*        | Semi-automatic  |         *  |      Datum          |          
 |                | Safety |              *    |           Datum     |
 |                | Easy To Use |          *   |                Datum|
