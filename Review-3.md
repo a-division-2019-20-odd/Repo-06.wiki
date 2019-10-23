@@ -80,12 +80,12 @@
 
 # 6.Identified List of Subsystems
 
-| SI.No.| Subsystem Name|
+| Sl.No.| Subsystem Name|
 |-------|---------------|
-|1| Insertion and sensing of the chocolate|
-|2|Chocolate Wrapping |
-|3|Collection of wrapped chocolates |
-|4| Indication of Process completion|
+|1| Folding And Apllying Glue|
+|2|Cutting And Punching|
+|3|Conveyer |
+|4| Storage|
 
 
 
