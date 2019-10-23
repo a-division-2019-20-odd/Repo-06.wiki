@@ -43,21 +43,21 @@
 |                 | Easy To Use |            -12|  As the process completes in the machine there is no chance of physical Interaction               |
 |                 | Portability |           4 |  As the size of machine is not small which makes less portable for the user               |
 |                 | Cost        |            -10| As there is Conveyer Belt  and 3 Dc motors, the cost of production increases  |
-|  *2.*        | Semi-automatic   |      18  |       It is because chocolates can be  easily wrapped after major part is wrapped         |          
-|                | Safety |              -16   |            Chances that cutter  may hit or damage the fingers while collecting chocolate     |
-|                | Easy To Use |         6   |       Its easy as machine wraps chocolate along the conveyor belt and only the chocolates must be inserted           |
-|                | Portability |          -8  |         The machine is heavy |
-|                |   Cost      |            10|          Its cost-Effective       |
-|  *3.*        | Semi-automatic  |         * |      Datum          |          
+|  *2.*        | Semi-automatic   |      18   |            |          
+|                | Safety |              -16  |            |
+|                | Easy To Use |         6    |            |
+|                | Portability |          -8  |            |
+|                |   Cost      |            10|            |
+|  *3.*        | Semi-automatic  |         *  |      Datum          |          
 |                | Safety |              *    |           Datum     |
-|                | Easy To Use |          * |                 Datum|
-|               | Portability |          *   |            Datum    |
-|                | Cost        |         *   |            Datum    |
-|  *4.*        | Semi-automatic   |         -9      |  The machine is totally automatic as chocolate gets wrapped on its own so cannot be used as semi-automatic  |          
-|                | Safety |         16     |  Machine is safe for the operators and don't cause any harmness to the desired product |
-|                | Easy To Use |          6    | Conceptual machine is user-friendly, almost easy to use and less training is required to operate |
-|               | Portability |            -8|  The machine is very heavy and portability is low          |
-|               | Cost        |           5      |      Its cost-Effective        |
+|                | Easy To Use |          *   |                Datum|
+|               | Portability |          *    |            Datum    |
+|                | Cost        |         *    |            Datum    |
+|  *4.*        | Semi-automatic   |         -9      |            |          
+|                | Safety |         16              |            |
+|                | Easy To Use |          6         |            |
+|               | Portability |            -8       |            |
+|               | Cost        |           5         |            |
 
 
 # 4.Selected Design
