@@ -8,7 +8,7 @@
 |  4.    | Portability    |               
 |  5.    | Cost           |       
 
-# 1.Weightage:
+# 1._Weightage_:
         
 
 
