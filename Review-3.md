@@ -82,7 +82,7 @@
 
 | Sl.No.| Subsystem Name|
 |-------|---------------|
-|1| Folding And Apllying Glue|
+|1| Folding And Applying Glue|
 |2|Cutting And Punching|
 |3|Conveyer |
 |4| Storage|
