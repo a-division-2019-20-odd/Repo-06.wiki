@@ -73,11 +73,11 @@ The best concept selected is ___________________ .
 
 | *Objectives* | *Weightage* |
 |----------------|---------------|
-| Semi-automatic |         9   |
-| Safety         |          8     |
-| Easy To Use    |           6    |
-| Portability    |            4 |
-| Cost           |          5     |
+| Semi-automatic |       9     |
+| Safety         |       7     |
+| Easy To Use    |       6     |
+| Portability    |       4    |
+| Cost           |       3     |
 
 
 # *2. Pugh chart*
@@ -97,11 +97,11 @@ The best concept selected is ___________________ .
 
 | Design Idea No. | Objective |  Score given  | Justification |
 |-----------------|-----------|---------------|---------------|   
-|  *1.*         | Semi-automatic |      18     |    The wrapping sheets are manually placed in the machine while the chocolates are dispensed automatically |
-|                 | Safety  |               8 |   As the process completes in the machine there is no chance of physical damage   |
-|                 | Easy To Use |            -12|  As the process completes in the machine there is no chance of physical damage               |
-|                 | Portability |           4 |  As the size of machine is 2X2 it makes portable for the user               |
-|                 | Cost        |            -10| As there are 3 dipensers and its mechanism it enchances the cost of production increases  |
+|  *1.*         | Semi-automatic |      18     |    There is a paper roll which is  |
+|                 | Safety  |               8 |   While the process completes in the machine there is no chance of physical damage   |
+|                 | Easy To Use |            -12|  As the process completes in the machine there is no chance of physical Interaction               |
+|                 | Portability |           4 |  As the size of machine is not small which makes less portable for the user               |
+|                 | Cost        |            -10| As there is Conveyer Belt  and 3 Dc motors, the cost of production increases  |
 |  *2.*        | Semi-automatic   |      18  |       It is because chocolates can be  easily wrapped after major part is wrapped         |          
 |                | Safety |              -16   |            Chances that cutter  may hit or damage the fingers while collecting chocolate     |
 |                | Easy To Use |         6   |       Its easy as machine wraps chocolate along the conveyor belt and only the chocolates must be inserted           |
@@ -123,12 +123,9 @@ The best concept selected is ___________________ .
 
 
 
-## According to the scores given  to the conceptual designs in pugh chart, Design 1 is most appropriate for chocolate Wrapping.
+## According to the scores given  to the conceptual designs in pugh chart, Design 1 is most appropriate for Paper Bag Making Machine
 
-
-
-
-
+![Selected Design](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/20191006_212839.jpeg)
 
 # 5.Clustering of Subfunctions and functions in glass box/Function tree.
 
