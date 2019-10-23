@@ -115,12 +115,12 @@ Interaction Details:
   
 *Cutting And Punching* 
 
-| Interaction |  Adding| Wrapping| Indication |
+| Interaction |  Adding| Storing | Indication |
 |-------------|--------|---------|------------|
 | Energy interaction | Yes | Yes | No |
-| Data interaction | No | Yes | No |
+| Data interaction | No | No | No |
 | Material interaction | Yes | Yes | No |
-| Spatial interaction | Yes | Yes | No | 
+| Spatial interaction | Yes | No | No | 
 
 *Conveyer Belt*
 
