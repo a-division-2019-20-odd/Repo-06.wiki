@@ -72,12 +72,6 @@
 
 
 
-
-![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Concept%20Architecture.png)
-
-
-
-
 # 6.Identified List of Subsystems
 
 | Sl.No.| Subsystem Name|
@@ -150,6 +144,3 @@ Interaction Details:
 
 
 # 9. Functional Tree vs Component Hierarchy
-
-
-![](https://github.com/a-division-2019-20-odd/Repo-01/blob/master/Screenshot%20(1).png)
