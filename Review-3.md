@@ -38,7 +38,7 @@
 
 | Design Idea No. | Objective |  Score given  | Justification |
 |-----------------|-----------|---------------|---------------|   
-|  *1.*         | Automatic |      18         |   There is a paper roll which is Unrolled into Machine|
+|  *1.*         | Automatic |      18         |   There is no Work Done Manually in between the Process|
 |                 | Safety  |               8 |   While the process completes in the machine there is no chance of physical damage   |
 |                 | Easy To Use |            -12|  As the process completes in the machine there is no chance of physical Interaction               |
 |                 | Portability |           4 |  As the size of machine is not small which makes less portable for the user               |
