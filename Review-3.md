@@ -54,10 +54,10 @@
 |               | Portability |          *    |            Datum    |
 |                | Cost        |         *    |            Datum    |
 |  *4.*        | Semi-automatic   |         -9      |            |          
-|                | Safety |         16              |            |
-|                | Easy To Use |          6         |            |
-|               | Portability |            -8       |            |
-|               | Cost        |           5         |            |
+|                | Safety |         16              | this is safe to use as it is covered by metal sheet |
+|                | Easy To Use |          6         |this is easy to use as there are no such difficult mechanisms   |
+|               | Portability |            -8       | this machine is also fixed and not portable  |
+|               | Cost        |           5         | this machine is a little expensive   |
 
 
 # 4.Selected Design
