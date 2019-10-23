@@ -2,7 +2,7 @@
 
 | Sl. No.| *Objectives* | 
 |--------|----------------|
-|  1.    | Semi-automatic | 
+|  1.    | Automatic | 
 |  2.    | Safety         |               
 |  3.    | Easy To Use    |               
 |  4.    | Portability    |               
@@ -14,7 +14,7 @@
 
 | *Objectives* | *Weightage* |
 |----------------|---------------|
-| Semi-automatic |       9     |
+| Automatic      |       9     |
 | Safety         |       7     |
 | Easy To Use    |       6     |
 | Portability    |       4    |
@@ -25,7 +25,7 @@
 
 | *Objectives*  | *Design Idea 1* | *Design Idea 2* | *Design Idea 3*  | *Design Idea 4*  |
 |-----------------|-----------------|----------------|--------------------|--------------------|
-| Semi-automatic      |        ++       |     ++          |       Datum   |          -     |
+| Automatic      |        ++       |     ++          |       Datum   |          -     |
 |  Safety       |              + |             --  |       Datum  |             ++  |
 | Easy To Use      |            --   |           +    |        Datum      |           +    |
 |  Portabity  |            +   |          -     |         Datum |             --  |    
