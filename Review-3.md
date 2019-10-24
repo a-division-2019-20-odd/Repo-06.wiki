@@ -69,6 +69,7 @@
 ![Selected Design](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/20191006_212839.jpeg)
 
 # 5.Clustering of Subfunctions and functions in glass box/Function tree.
+![Glass Box](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/GLASS%20BOX.png)
 
 
 
