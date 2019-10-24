@@ -135,12 +135,3 @@ Interaction Details:
 | Spatial interaction | No |
 
 
-
-
-
-
-
-
-
-
-# 9. Functional Tree vs Component Hierarchy
