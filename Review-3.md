@@ -77,9 +77,9 @@
 
 | Sl.No.| Subsystem Name|
 |-------|---------------|
-|1| Folding And Applying Glue|
-|2|Cutting And Punching|
-|3|Conveyer |
+|1| Folding |
+|2|Applying Glue|
+|3|Cutting And Punching|
 |4| Storage|
 
 
@@ -99,7 +99,7 @@ Interaction Details:
 
 # 8.System Interaction details table(for all the subsystems)
  
- *Folding And Applying Glue*
+ *Folding *
 
 | Interaction |     |  
 |-------------|----------|
@@ -108,7 +108,7 @@ Interaction Details:
 | Material interaction | Yes |
 | Spatial interaction | Yes |
   
-*Cutting And Punching* 
+*Applying Glue* 
 
 | Interaction |  | 
 |-------------|--------|
@@ -117,7 +117,7 @@ Interaction Details:
 | Material interaction | Yes |
 | Spatial interaction | Yes |
 
-*Conveyer Belt*
+*Cutting And Punching*
 
 | Interaction |  | 
 |-------------|--------|
