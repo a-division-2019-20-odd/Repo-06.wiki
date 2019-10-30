@@ -12,7 +12,9 @@
 ## FLOW CHART :
 #  SUB SYSTEM 4 : Dispensing and Storage 
 ## 3D MODEL :
-
+## BILL OF MATERIALS :
+ | S.NO	| PART NAME| MATERIALS WITH WHICH THE PART IS MADE UP OF |DESCRIPTION|QUANTITY|FABRICATION PROCESSES|COST |
+ |------|----------|---------------------------------------------|-----------|--------|---------------------|-----|
 ## CIRCUIT DIAGRAM :
 
 ## FLOW CHART :
