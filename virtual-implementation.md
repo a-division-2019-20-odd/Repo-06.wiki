@@ -1,6 +1,6 @@
 # SUB SYSTEM 1 : GLUEING
-## 3D MODEL :
-## CIRCUIT DIAGRAM :![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Screenshot%20(19).png)
+## 3D MODEL ::![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Screenshot%20(19).png)
+## CIRCUIT DIAGRAM 
 ## FLOW CHART :
 
 # SUB SYSTEM 2 : FOLDING
