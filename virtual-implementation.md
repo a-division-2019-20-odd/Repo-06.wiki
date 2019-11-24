@@ -4,7 +4,7 @@
 ## FLOW CHART :
 
 # SUB SYSTEM 2 : FOLDING
-## 3D MODEL :
+## 3D MODEL :![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Screenshot%20(20).png)
 ## CIRCUIT DIAGRAM :![Circuit](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/folding.png)
 ## FLOW CHART :
 
