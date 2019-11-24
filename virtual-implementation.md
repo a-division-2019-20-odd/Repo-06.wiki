@@ -9,7 +9,7 @@
 ## FLOW CHART :
 
 # SUB SYSTEM 3 : STORAGE BOX
-## 3D MODEL : 
+## 3D MODEL : ![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Screenshot%20(21).png)
  # WHOLE SYSTEM : PAPER BAG MAKING MACHINE
  ## 3D MODEL:
 ## FLOW CHART:
