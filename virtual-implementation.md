@@ -18,3 +18,4 @@
  | S.NO	| PART NAME| MATERIALS WITH WHICH THE PART IS MADE UP OF |DESCRIPTION|QUANTITY|FABRICATION PROCESSES|COST |
  |------|----------|---------------------------------------------|-----------|--------|---------------------|-----|
 
+![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/New%20Doc%202019-11-25%2016.16.53_1.jpg)
