@@ -16,5 +16,6 @@
 ## CIRCUIT DIAGRAM :![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Screenshot%20(24).png)
 ## BILL OF MATERIALS:
 
-![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/New%20Doc%202019-11-25%2016.16.53_2.jpg)
+
 ![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/New%20Doc%202019-11-25%2016.16.53_1.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/New%20Doc%202019-11-25%2016.16.53_2.jpg)
