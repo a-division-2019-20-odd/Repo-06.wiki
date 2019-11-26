@@ -7,6 +7,7 @@
 ![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Screenshot%20(26).png)
 
 ## FLOW CHART :
+![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/glue%20flowstart.png)
 
 # SUB SYSTEM 2 : FOLDING
 
