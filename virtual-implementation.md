@@ -17,7 +17,7 @@
 ![Circuit](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/folding.png)
 
 ## FLOW CHART :
-![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/IMG-20191125-WA0004.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/IMG-20191126-WA0001.jpg)
 
 # SUB SYSTEM 3 : STORAGE BOX
 
