@@ -27,7 +27,7 @@
 
  # WHOLE SYSTEM : PAPER BAG MAKING MACHINE
 
- ## 3D MODEL:
+ ## 3D MODEL:![](https://github.com/a-division-2019-20-odd/Repo-06/blob/master/Screenshot%20(1).png)
 
 ## FLOW CHART:
 
